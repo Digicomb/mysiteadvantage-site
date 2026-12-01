@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>MySiteAdvantage | Websites for small business, built and hosted</title>
+		<meta
+			name="description"
+			content="MySiteAdvantage brings together Rapid Design Agency, which designs and launches small business websites in days, and MyHostAdvantage, managed WordPress hosting for small business."
+		/>
+		<link rel="canonical" href="https://mysiteadvantage.com/" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="theme-color" content="#121a2f" />
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="MySiteAdvantage" />
+		<meta property="og:title" content="MySiteAdvantage | Websites for small business, built and hosted" />
+		<meta
+			property="og:description"
+			content="Two focused services for small business websites: rapid design and launch, and managed WordPress hosting."
+		/>
+		<meta property="og:url" content="https://mysiteadvantage.com/" />
+		<style>
+			:root {
+				--night: #121a2f;
+				--ink: #1e2537;
+				--muted: #586178;
+				--line: #e1e5ef;
+				--bg: #f8f9fc;
+				--blue: #2f6fd0;
+				--blue-dark: #1d4f8c;
+				--blue-text: #1f5fbf;
+				--amber: #e9973a;
+				--violet: #6a4cf0;
+				--violet-dark: #3b2a8f;
+				--violet-text: #5435d6;
+				--coral: #ff6b4a;
+				--radius: 20px;
+				font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+				color: var(--ink);
+				background: var(--bg);
+				line-height: 1.6;
+				-webkit-font-smoothing: antialiased;
+			}
+
+			*,
+			*::before,
+			*::after {
+				box-sizing: border-box;
+			}
+
+			body {
+				margin: 0;
+				background: var(--bg);
+			}
+
+			img {
+				display: block;
+			}
+
+			h1,
+			h2 {
+				font-weight: 800;
+				letter-spacing: -0.025em;
+				line-height: 1.1;
+				margin: 0 0 0.45em;
+				color: var(--night);
+			}
+
+			p {
+				margin: 0 0 1em;
+			}
+
+			.wrap {
+				width: 100%;
+				max-width: 1040px;
+				margin: 0 auto;
+				padding: 0 20px;
+			}
+
+			/* Header */
+			header {
+				padding: 22px 0;
+			}
+
+			.brand {
+				display: inline-flex;
+				align-items: center;
+				gap: 10px;
+				font-size: 1.3rem;
+				font-weight: 500;
+				letter-spacing: -0.02em;
+				color: var(--night);
+				text-decoration: none;
+			}
+
+			.brand strong {
+				font-weight: 800;
+				background: linear-gradient(90deg, var(--blue-text), var(--violet-text));
+				-webkit-background-clip: text;
+				background-clip: text;
+				color: transparent;
+			}
+
+			/* Intro panel */
+			.intro {
+				position: relative;
+				overflow: hidden;
+				border-radius: var(--radius);
+				padding: 64px 56px;
+				color: #fff;
+				background:
+					radial-gradient(ellipse at 90% 10%, rgba(106, 76, 240, 0.55), transparent 55%),
+					radial-gradient(ellipse at 5% 100%, rgba(47, 111, 208, 0.55), transparent 55%),
+					linear-gradient(135deg, #0f1d2e, #1c1640);
+			}
+
+			.eyebrow {
+				display: inline-block;
+				font-size: 0.8rem;
+				font-weight: 700;
+				letter-spacing: 0.14em;
+				text-transform: uppercase;
+				margin-bottom: 12px;
+			}
+
+			.intro .eyebrow {
+				color: #c9d8ff;
+			}
+
+			.intro h1 {
+				color: #fff;
+				font-size: clamp(2.3rem, 5.5vw, 3.8rem);
+				max-width: 720px;
+			}
+
+			.intro h1 em {
+				font-style: normal;
+				background: linear-gradient(90deg, #8fb8f5, #b9a8ff);
+				-webkit-background-clip: text;
+				background-clip: text;
+				color: transparent;
+			}
+
+			.intro p {
+				font-size: 1.18rem;
+				max-width: 640px;
+				color: rgba(255, 255, 255, 0.82);
+				margin: 0;
+			}
+
+			/* Brand panels */
+			.brands {
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 24px;
+				margin: 24px 0 56px;
+			}
+
+			.panel {
+				text-decoration: none;
+				color: inherit;
+				display: flex;
+				flex-direction: column;
+				background: #fff;
+				border: 1px solid var(--line);
+				border-top: 6px solid var(--accent);
+				border-radius: var(--radius);
+				padding: 36px 32px 32px;
+				transition: box-shadow 0.15s, transform 0.15s;
+			}
+
+			.panel:hover {
+				box-shadow: 0 18px 40px rgba(18, 26, 47, 0.1);
+				transform: translateY(-2px);
+			}
+
+			.panel.mha {
+				--accent: var(--blue);
+				--accent-text: var(--blue-text);
+				--cta: var(--amber);
+			}
+
+			.panel.rda {
+				--accent: var(--violet);
+				--accent-text: var(--violet-text);
+				--cta: var(--coral);
+			}
+
+			.panel-head {
+				display: flex;
+				align-items: center;
+				gap: 14px;
+				margin-bottom: 22px;
+			}
+
+			.panel-head img {
+				width: 52px;
+				height: 52px;
+			}
+
+			.panel-name {
+				font-size: 1.35rem;
+				font-weight: 500;
+				letter-spacing: -0.02em;
+				color: var(--night);
+			}
+
+			.panel-name strong {
+				font-weight: 800;
+				color: var(--accent-text);
+			}
+
+			.panel .eyebrow {
+				color: var(--accent-text);
+				margin-bottom: 8px;
+			}
+
+			.panel h2 {
+				font-size: 1.7rem;
+			}
+
+			.panel p {
+				color: var(--muted);
+			}
+
+			.panel ul {
+				list-style: none;
+				padding: 0;
+				margin: 0 0 28px;
+				flex: 1;
+			}
+
+			.panel li {
+				position: relative;
+				padding: 6px 0 6px 24px;
+				font-weight: 500;
+			}
+
+			.panel li::before {
+				content: '';
+				position: absolute;
+				left: 0;
+				top: 0.95em;
+				width: 12px;
+				height: 7px;
+				border-left: 2.5px solid var(--accent);
+				border-bottom: 2.5px solid var(--accent);
+				transform: rotate(-45deg);
+			}
+
+			.btn {
+				display: block;
+				text-align: center;
+				padding: 14px 24px;
+				border-radius: 999px;
+				font-weight: 700;
+				text-decoration: none;
+				background: var(--cta);
+				color: var(--night);
+				transition: filter 0.15s;
+			}
+
+			.btn:hover {
+				filter: brightness(1.08);
+			}
+
+			a:focus-visible {
+				outline: 3px solid var(--accent, var(--violet));
+				outline-offset: 3px;
+			}
+
+			footer {
+				border-top: 1px solid var(--line);
+				padding: 24px 0 40px;
+				color: var(--muted);
+				font-size: 0.92rem;
+			}
+
+			@media (max-width: 760px) {
+				.intro {
+					padding: 44px 26px;
+				}
+
+				.brands {
+					grid-template-columns: 1fr;
+				}
+
+				.panel {
+					padding: 30px 24px 26px;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<div class="wrap">
+			<header>
+				<a class="brand" href="/">
+					<img src="/favicon.svg" alt="" width="38" height="38" />
+					<span>My<strong>Site</strong>Advantage</span>
+				</a>
+			</header>
+
+			<main>
+				<section class="intro">
+					<span class="eyebrow">Websites for small business</span>
+					<h1>Your website, <em>built and hosted.</em></h1>
+					<p>
+						MySiteAdvantage brings together two focused services for small businesses. One designs and launches a
+						professional website in days. The other keeps your WordPress site fast, secure and backed up. Use one, or
+						let us handle both.
+					</p>
+				</section>
+
+				<div class="brands">
+					<a class="panel mha" href="https://myhostadvantage.com">
+						<div class="panel-head">
+							<img src="/assets/myhostadvantage.svg" alt="" width="52" height="52" />
+							<span class="panel-name">My<strong>Host</strong>Advantage</span>
+						</div>
+						<span class="eyebrow">Have a WordPress site?</span>
+						<h2>Your WordPress site, handled.</h2>
+						<p>Managed WordPress hosting for small businesses. One plan with everything included.</p>
+						<ul>
+							<li>Ready minutes after you sign up</li>
+							<li>SSL, CDN, firewall and daily backups</li>
+							<li>Uptime monitoring and free migration</li>
+						</ul>
+						<span class="btn">Visit MyHostAdvantage.com</span>
+					</a>
+
+					<a class="panel rda" href="https://rapiddesignagency.com">
+						<div class="panel-head">
+							<img src="/assets/rapiddesignagency.svg" alt="" width="52" height="52" />
+							<span class="panel-name">Rapid<strong>Design</strong>Agency</span>
+						</div>
+						<span class="eyebrow">Need a new website?</span>
+						<h2>A professional website, live in days.</h2>
+						<p>Rapid website design and launch for small businesses, at a fixed price quoted up front.</p>
+						<ul>
+							<li>Custom design for your brand</li>
+							<li>Fast, mobile-first and search-ready</li>
+							<li>Launch handled from start to finish</li>
+						</ul>
+						<span class="btn">Visit RapidDesignAgency.com</span>
+					</a>
+				</div>
+			</main>
+
+			<footer>&copy; 2026 MySiteAdvantage</footer>
+		</div>
+	</body>
+</html>
